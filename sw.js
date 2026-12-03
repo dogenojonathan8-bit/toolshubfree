@@ -1,4 +1,4 @@
-const CACHE = 'smarttoolshub-v1';
+const CACHE = 'smarttoolshub-v2';
 const FILES = [
   '/index.html',
   '/paycalcpro.html',
